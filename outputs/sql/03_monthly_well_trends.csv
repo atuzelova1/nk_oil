@@ -58,8 +58,8 @@ NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-02,660,2951.85797307708,0
 NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-03,726,3465.4285372572485,0
 NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-04,477,3560.405008750194,0
 NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-05,264,24516.432511431456,155
-NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-06,595,-1610.971068247139,582
-NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-07,726,-388.2692401419482,708
+NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-06,595,-1610.9710682471393,582
+NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-07,726,-388.26924014194833,708
 NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-08,706,-8347.196450926775,685
 NK-7,sucker_rod_pump,dynamometer_area,unitless,2026-09,668,-3486.2622385889504,651
 NK-7,sucker_rod_pump,max_rod_weight,kg,2026-01,731,9238.491035871713,0
@@ -88,7 +88,7 @@ NK-7,sucker_rod_pump,pump_fillage,%,2026-05,264,52.878484863730186,0
 NK-7,sucker_rod_pump,pump_fillage,%,2026-06,595,45.931109825425004,0
 NK-7,sucker_rod_pump,pump_fillage,%,2026-07,726,44.57711236126471,0
 NK-7,sucker_rod_pump,pump_fillage,%,2026-08,706,45.814925408178965,0
-NK-7,sucker_rod_pump,pump_fillage,%,2026-09,668,44.11178444481647,0
+NK-7,sucker_rod_pump,pump_fillage,%,2026-09,668,44.11178444481648,0
 NK-75,fountain,casing_pressure,atm,2026-01,738,17.67067745300469,0
 NK-75,fountain,casing_pressure,atm,2026-02,623,20.69944565466636,0
 NK-75,fountain,casing_pressure,atm,2026-03,175,23.600897959183676,0
@@ -244,7 +244,7 @@ NK-83,fountain,tubing_pressure,atm,2026-02,659,8.91910717296529,0
 NK-83,fountain,tubing_pressure,atm,2026-03,724,6.797718034727704,0
 NK-83,fountain,tubing_pressure,atm,2026-04,698,7.198747953336062,0
 NK-83,fountain,tubing_pressure,atm,2026-05,743,7.315816669871178,0
-NK-83,fountain,tubing_pressure,atm,2026-06,717,7.443017865444644,0
+NK-83,fountain,tubing_pressure,atm,2026-06,717,7.443017865444643,0
 NK-83,fountain,tubing_pressure,atm,2026-07,740,7.172314993564993,0
 NK-83,fountain,tubing_pressure,atm,2026-08,734,7.058663066043856,0
 NK-83,fountain,tubing_pressure,atm,2026-09,698,3.871860076408787,0
@@ -257,7 +257,7 @@ NK-86,sucker_rod_pump,SPM,strokes/min,2026-06,717,6.938750213833895,0
 NK-86,sucker_rod_pump,SPM,strokes/min,2026-07,740,6.044625053625054,0
 NK-86,sucker_rod_pump,SPM,strokes/min,2026-08,734,6.16920722503352,0
 NK-86,sucker_rod_pump,SPM,strokes/min,2026-09,706,7.598624314267728,0
-NK-86,sucker_rod_pump,dynamometer_area,unitless,2026-01,727,8339.928771825229,0
+NK-86,sucker_rod_pump,dynamometer_area,unitless,2026-01,727,8339.92877182523,0
 NK-86,sucker_rod_pump,dynamometer_area,unitless,2026-02,660,8997.469959321717,0
 NK-86,sucker_rod_pump,dynamometer_area,unitless,2026-03,727,8685.314750758993,0
 NK-86,sucker_rod_pump,dynamometer_area,unitless,2026-04,477,10893.645007728146,0
@@ -274,7 +274,7 @@ NK-86,sucker_rod_pump,max_rod_weight,kg,2026-05,446,9699.091989077191,0
 NK-86,sucker_rod_pump,max_rod_weight,kg,2026-06,717,10365.413017603812,0
 NK-86,sucker_rod_pump,max_rod_weight,kg,2026-07,740,10019.350837623339,13
 NK-86,sucker_rod_pump,max_rod_weight,kg,2026-08,734,10432.814998810605,32
-NK-86,sucker_rod_pump,max_rod_weight,kg,2026-09,706,12408.470631548182,62
+NK-86,sucker_rod_pump,max_rod_weight,kg,2026-09,706,12408.47063154818,62
 NK-86,sucker_rod_pump,min_rod_weight,kg,2026-01,727,7604.875447588481,0
 NK-86,sucker_rod_pump,min_rod_weight,kg,2026-02,660,7617.405247113998,0
 NK-86,sucker_rod_pump,min_rod_weight,kg,2026-03,727,7544.271666557499,0
@@ -340,7 +340,7 @@ NK-91,sucker_rod_pump,pump_fillage,%,2026-08,729,78.20703248260361,0
 NK-91,sucker_rod_pump,pump_fillage,%,2026-09,640,75.84546795107137,0
 NK-93,sucker_rod_pump,SPM,strokes/min,2026-01,681,5.575340897576531,0
 NK-93,sucker_rod_pump,SPM,strokes/min,2026-02,660,5.4864540445323975,0
-NK-93,sucker_rod_pump,SPM,strokes/min,2026-03,727,5.529775173250421,0
+NK-93,sucker_rod_pump,SPM,strokes/min,2026-03,727,5.529775173250422,0
 NK-93,sucker_rod_pump,SPM,strokes/min,2026-04,668,5.823844536799757,0
 NK-93,sucker_rod_pump,SPM,strokes/min,2026-05,731,3.6005211944538207,0
 NK-93,sucker_rod_pump,SPM,strokes/min,2026-06,717,3.16640490077101,0
